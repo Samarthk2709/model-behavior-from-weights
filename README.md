@@ -1,8 +1,8 @@
 # Can model weights reveal hidden behavior?
 
-[Open the full report](report/article.html) · [References](report/references.md) · [Methods](report/methods.md) · [Results](results/)
+[Read the interactive report](https://samarthk2709.github.io/model-behavior-from-weights/) · [References](report/references.md) · [Methods](report/methods.md) · [Results](results/)
 
-Download or open the HTML file locally in a browser for the interactive diagrams, narration, equations and citations.
+The [standalone HTML file](report/article.html) includes the diagrams, narration, equations and citations for offline reading. GitHub Pages serves a copy of this file as `index.html` on the `gh-pages` branch. When revising the article, update both copies.
 
 On Qwen3-14B, the choice of reference changed the answer dramatically. Each row compares the same 56 AuditBench models with 56 ordinary fine-tunes.
 
