@@ -1,0 +1,13 @@
+reference,method,detected,targets,false_alerts_min,false_alerts_max,controls
+Replies only,Final answers,19,56,1,1,56
+Replies only,Reply probabilities,39,56,18,18,56
+with the base model,Activations,52,56,1,1,56
+with the base model,Weights,56,56,2,2,56
+with the base model,Combined,53,56,0,0,56
+with 20 normal models,Activations,55,56,1,1,56
+with 20 normal models,Weights,50,56,0,0,56
+with 20 normal models,Combined,54,56,0,0,56
+with nothing to subtract,Raw weights,1,56,22,22,56
+with nothing to subtract,Raw activations,42,56,12,12,56
+with nothing to subtract,Raw activations + replies,43,56,3,4,56
+with nothing to subtract,RSA topic links,11,56,0,0,56

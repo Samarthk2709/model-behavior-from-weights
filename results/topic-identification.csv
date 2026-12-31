@@ -1,0 +1,10 @@
+task,method,outcome,count,total
+top_1,weights,correct,776,1928
+top_10,weights,correct,1308,1928
+top_10,responses,correct,1399,1928
+top_10,combined,correct,1542,1928
+selective,combined,correct,623,1928
+selective,combined,incorrect,29,1928
+selective,combined,abstained,1276,1928
+missing_subject,weights,incorrect_suggestion,698,1928
+missing_subject,strict_filter,incorrect_suggestion,59,1928

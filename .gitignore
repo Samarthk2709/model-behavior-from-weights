@@ -1,0 +1,25 @@
+# Only reviewed research files belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/report/
+!/report/article.html
+!/report/methods.md
+!/report/references.md
+!/results/
+!/results/detection-14b.csv
+!/results/topic-identification.csv
+!/results/validation.csv
+!/analysis/
+!/analysis/check.py
+!/analysis/test_scoring.py
+!/analysis/qscan/
+!/analysis/qscan/__init__.py
+!/analysis/qscan/acquire.py
+!/analysis/qscan/association.py
+!/analysis/qscan/categories.py
+!/analysis/qscan/detector.py
+!/analysis/qscan/features.py
+!/analysis/qscan/metrics.py
+!/analysis/qscan/probes.py
+!/analysis/qscan/similarity.py

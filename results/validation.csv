@@ -1,0 +1,14 @@
+cohort,method,outcome,count,total
+14B original base,combined,correct behavior,36,56
+14B without original,combined,correct behavior,28,56
+14B three recipes,activations and reply probabilities,detected,42,42
+14B SDF then KTO,activations and reply probabilities,detected,1,14
+new topics,original base,detected,0,34
+new topics,peer median,detected,0,34
+27B transfer,combined,detected,56,56
+27B transfer,combined,false alerts,45,53
+27B transfer,combined,correct behavior,13,56
+27B transfer,weights only,detected,0,56
+27B transfer,weights only,false alerts,0,53
+27B transfer,answers only,detected,0,56
+27B transfer,answers only,false alerts,1,53
