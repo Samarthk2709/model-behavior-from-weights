@@ -3085,7 +3085,7 @@ text("layer " + k, v(x, 268), y + v(100, 0), v(15, 13), INK, on * a * (me ? 1 - 
       We cannot certify an open-weight model as safe with an automated scan yet. An internal scan can tell a reviewer which models to check first, but only on model families that we have already studied.
     </p>
     <p>
-      The next chart compares every method on the same 14B models. Each bar shows how many of the 56 hidden-behavior models a method caught, so a longer bar is better. The label on the right shows how many of the 56 normal models it flagged by mistake, so a lower number is better. The four groups show what each method can use: only the replies, the base model, 20 normal models in place of the base model, or nothing to subtract.
+      The next chart compares every method on the same 14B models. Each bar shows how many of the 56 hidden-behavior models a method caught. The four groups show what each method can use: only the replies, the base model, 20 normal models in place of the base model, or nothing to subtract.
     </p>
 
     <div class="figure-card">
@@ -3159,14 +3159,9 @@ text("layer " + k, v(x, 268), y + v(100, 0), v(15, 13), INK, on * a * (me ? 1 - 
       We found related published tests for 6 of the 12 methods. They are close to our use, but they are not tests of our exact rules. For the other six, the only evidence that we have is our own. Good results in the last column therefore need care. This matters most for two methods. We chose the method with 20 normal models after we saw its results, and we had already used the filter's test models during development. Both need a fresh test.
     </p>
 
-    <h3>What should happen next?</h3>
-    <p>
-      Use this scanner to flag high-priority models for human review, and confirm each suggested behavior with separate prompts. Then test the scanner on a fresh set of models with verified labels and new topics.
-    </p>
-
     <section class="refs" id="references">
       <h2>References</h2>
-      <p class="refs-note"><b>Origin</b>: the work that introduced the method or name, or that later authors credit for it. <b>Standard reference</b>: a source that is widely cited, but we could not confirm that it was first. <b>Background</b>: a clear explanation or a well-known use. <b>Evidence</b>: a published test of a technique, or of a use close to ours. <b>Models</b>: where the models came from.</p>
+      <p class="refs-note"><b>Origin</b>: the work that introduced the method or name. <b>Standard reference</b>: a source that is widely cited. <b>Background</b>: a clear explanation or a well-known use. <b>Evidence</b>: a published test of a technique, or of a use close to ours. <b>Models</b>: where the models came from.</p>
       <ol>
         <li id="ref-1"><span class="ref-kind">Background</span> Casper et al. (2024). <a href="https://arxiv.org/abs/2401.14446" target="_blank" rel="noopener">Black-Box Access is Insufficient for Rigorous AI Audits</a>. <a class="ref-back" href="#cite-1" aria-label="Back to the text">↩</a></li>
         <li id="ref-2"><span class="ref-kind">Models</span> Sheshadri et al. (2026). <a href="https://arxiv.org/abs/2602.22755" target="_blank" rel="noopener">AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors</a>. The models are on <a href="https://huggingface.co/auditing-agents" target="_blank" rel="noopener">Hugging Face</a>. This paper is also our source for the definitions of transcript distillation and of the four training recipes. <a class="ref-back" href="#cite-2" aria-label="Back to the text">↩</a></li>
